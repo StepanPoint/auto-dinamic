@@ -1,0 +1,20 @@
+{
+  "geode": "5.11.2",
+  "gd": { "win": "2.2081", "android": "2.2081" },
+  "version": "v1.0.0",
+  "id": "voiddev.auto-dynamic",
+  "name": "Auto Dynamic",
+  "developer": "voiddev",
+  "description": "Adds move, rotate and scale dynamics to selected editor objects.",
+  "settings": {
+    "from": { "type": "string", "name": "Appear From", "default": "bottom", "one-of": ["bottom", "top", "left", "right", "none"] },
+    "distance": { "type": "float", "name": "Distance (blocks)", "default": 0.5, "min": 0.0, "max": 30.0 },
+    "duration": { "type": "float", "name": "Duration (sec)", "default": 0.3, "min": 0.0, "max": 10.0 },
+    "easing": { "type": "string", "name": "Easing", "default": "back out", "one-of": ["none", "ease out", "ease in", "elastic out", "bounce out", "expo out", "back out"] },
+    "rotate": { "type": "float", "name": "Rotate (degrees, 0 = off)", "default": 0.0, "min": -720.0, "max": 720.0 },
+    "scale": { "type": "float", "name": "Start Scale (1 = off)", "default": 1.0, "min": 0.1, "max": 5.0 },
+    "lead": { "type": "float", "name": "Appear: blocks before", "default": 8.0, "min": 0.0, "max": 60.0 },
+    "return": { "type": "bool", "name": "Hide after passing", "default": true },
+    "trail": { "type": "float", "name": "Hide: blocks after", "default": 6.0, "min": 0.0, "max": 60.0 }
+  }
+}
